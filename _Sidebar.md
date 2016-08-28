@@ -2,3 +2,4 @@
 #[[Syntax|Syntax]]
 * [[Variables|Variables]]
 * [[Functions|Functions]]
+* [[Generators|Generators]]
