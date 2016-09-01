@@ -1,4 +1,5 @@
 [[Home|Home]]   
+[[Project Files|Project Files]]
 #[[Syntax|Syntax]]
 * [[Variables|Variables]]
 * [[Functions|Functions]]
