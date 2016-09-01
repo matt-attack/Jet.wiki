@@ -1,4 +1,5 @@
-Every Jet program or library contains a project.jp file. This file specifies dependencies, build configurations, post/pre build steps and various other project properties. Here is an example for a library making use of most of the currently available options:
+Every Jet program or library contains a project.jp file. This file specifies dependencies, build configurations, post/pre build steps and various other project properties. 
+Here is an example for a library making use of most of the currently available options:
 
 
     requires: ../jetcore
@@ -12,6 +13,6 @@ Every Jet program or library contains a project.jp file. This file specifies dep
     headers: lua.h lauxlib.h
 
     [debug]
-    prebuild: ""
-    postbuild: ""
-    config: ""
+    prebuild: "echo prebuild;"
+    postbuild: "echo postbuild;"
+    config: "-f -r"
