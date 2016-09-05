@@ -2,12 +2,12 @@ Extension methods allow you to add a function to a struct or a trait later after
 
     struct B
     {
-	int b_val;
+	    int b_val;
 	
-	fun void T()
-	{
+	    fun void T()
+	    {
 	
-	}
+	    }
     }
 
     fun void B::Extension()
