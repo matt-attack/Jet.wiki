@@ -1,13 +1,8 @@
-Extension methods allow you to add a function to a struct or a trait later after it is already defined.
+Extension methods allow you to add a function to a **struct** or a **trait** later after it is already defined.
 
     struct B
     {
 	    int b_val;
-	
-	    fun void T()
-	    {
-	
-	    }
     }
 
     fun void B::Extension()
