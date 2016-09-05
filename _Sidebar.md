@@ -4,3 +4,4 @@
 * [[Variables|Variables]]
 * [[Functions|Functions]]
 * [[Generators|Generators]]
+* [[Extension Methods|Extension Methods]]
