@@ -1,4 +1,4 @@
-Extension methods allow you to add a function to a **struct** or a **trait** later after it is already defined.
+Extension methods allow you to add a function to a **struct** or a **trait** after it is already defined.
 
     struct B
     {
