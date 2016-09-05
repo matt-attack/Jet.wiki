@@ -1,4 +1,4 @@
-Functions are what make things happen in a program. Every executable must have an entry point, **main**:
+Functions are what make things happen in a program. Every executable must have an entry point, **main** which can be defined as so:
 
     fun void main()
     {
