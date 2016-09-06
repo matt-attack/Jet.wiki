@@ -1,1 +1,1 @@
-hi
+A structure is the main component of . It can contain multiple data points and can have multiple methods associated with it to perform tasks on this or other data.
