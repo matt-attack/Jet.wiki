@@ -15,6 +15,7 @@ files: (space delimited list of all source files in your program)
 
 [[build_type]] (replace build_type with your build configuration name)
 prebuild: "" (string of commands to run prior to building with this config)
-postbuid: "" (string of commands to run after building with this config
+postbuid: "" (string of commands to run after building with this config)
+config: "" (string of commands to give jet when running with this build type)
 ```
 Each section of the project file can span any number of lines.
