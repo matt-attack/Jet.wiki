@@ -23,3 +23,5 @@ Available command line options:
  --target target_name: sets the compilation target as a triplet such as 'i686-pc-linux-gnu'
 
  --linker linker_command: sets the command for the linker you want to uses, defaults to gnu ld style usage for any custom linker
+
+ --debug 0/1/2: specifies amount of debug information to output, 0 is none, 1 is line information, 2 is everything
