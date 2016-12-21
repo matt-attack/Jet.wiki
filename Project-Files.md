@@ -2,17 +2,19 @@ Every Jet program or library contains a project.jp file. This file specifies dep
 Here is an example for a library making use of most of the currently available options:
 
 
-    requires: ../jetcore
-    files: test.jet
-    libs: "C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\lib\msvcrt.lib" 
-    "C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\lib\oldnames.lib" 
-    "C:\Program Files (x86)\Windows Kits\8.1\Lib\winv6.3\um\x86\kernel32.lib" 
-    "C:\Program Files (x86)\Windows Kits\8.1\Lib\winv6.3\um\x86\uuid.lib"
-    Lua.lib 
+The format of Jet project files looks as follows:
+Text in [ ] denotes optional. Text in ( ) are comments.
+```cpp
+[lib:] (only if you are making a library, not an executable)
+files: (space delimited list of all source files in your program)
+[requires:] (space delimited list of paths to all required libraries)
+[libs:] (space delimited list of libraries to link to)
+[defines:] (space delimited list of defines used with conditional compilation
+[headers:] (space delimited list of C headers to convert to Jet and include in project)
 
-    headers: lua.h lauxlib.h
 
-    [debug]
-    prebuild: "echo prebuild;"
-    postbuild: "echo postbuild;"
-    config: "-f -r"
+[[build_type]] (replace build_type with your build configuration name)
+prebuild: "" (string of commands to run prior to building with this config)
+postbuid: "" (string of commands to run after building with this config
+```
+Each section of the project file can span any number of lines.
