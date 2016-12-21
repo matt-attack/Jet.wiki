@@ -2,6 +2,10 @@ To build a project one can simply run 'jet' followed by the name of the project 
 
     jet project_name
 
+To specify the build configuration you want to use specify it after the project name as so:
+
+    jet project_name configuration_name
+
 To build the project in your current directory one can run:
 
     jet build
