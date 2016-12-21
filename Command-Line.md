@@ -6,6 +6,8 @@ To specify the build configuration you want to use specify it after the project 
 
     jet project_name configuration_name
 
+If no build configuration is specified it defaults to the first one in the project file
+
 To build the project in your current directory one can run:
 
     jet build
