@@ -4,5 +4,6 @@
 #[[Syntax|Syntax]]
 * [[Variables|Variables]]
 * [[Functions|Functions]]
+* [[Structs|Structs]]
 * [[Generators|Generators]]
 * [[Extension Methods|Extension Methods]]
