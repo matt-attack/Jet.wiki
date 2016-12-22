@@ -20,11 +20,11 @@ or
 
     let b = A();
 
-accessing members can be done using **.**:
+Accessing members can be done using the **.** operator:
 
     b.member = 7;
 
-same with functions
+The same can be done with functions:
 
     b.Add(7);
 
