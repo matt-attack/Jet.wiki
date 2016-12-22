@@ -1,4 +1,4 @@
-A structure is an object that can contain member variables and functions. This functions much like a class in C++ would and can inherit from other classes. The main difference between Jet and C++ is that every function defaults to being 'virtual'. Every member has public visibility.
+A structure is an object that can contain member variables and functions. This functions much like a class in C++ would and can inherit from other classes. The main difference between structs in  Jet and C++ is that every member function defaults to being 'virtual'. Every member has public visibility.
 
 An example **struct** in jet:
 
