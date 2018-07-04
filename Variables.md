@@ -1,4 +1,4 @@
-#Variables in Jet
+## Variables in Jet
 All types of variables in Jet can be defined using the 'let' keyword. The example below shows the definition of a variable of type *int* with the name 'x' and a value of 5:
 
     let int x = 5;
