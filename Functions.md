@@ -17,8 +17,9 @@ The argument declarations are much like that of *let* statements and consist of 
 
 Functions can also be declared inline in the form of lambdas. These can simply be inline functions or they can capture local values in their scope.
 
-You declare a non-capturing lambdas as follows, the typename is optional:
+You declare a non-capturing lambdas as follows (the function typename is optional):
 
+    // This is a lambda that takes in a char*, and two int arguments then returns void
     let void(char*,int,int) fn = [0](char* t, int x, int p)->void
     {
 
