@@ -20,7 +20,8 @@ Functions can also be declared inline in the form of lambdas. These can simply b
 You declare a non-capturing lambdas as follows (the function typename is optional):
 
     // This is a lambda that takes in a char*, and two int arguments then returns void
-    // The 0 between the [] indicates noncapturing. This allows it to be stored as just a raw function pointer
+    // The 0 between the [] indicates noncapturing. 
+    // This allows it to be stored as just a raw function pointer
     let void(char*,int,int) fn = [0](char* t, int x, int p)->void
     {
 
