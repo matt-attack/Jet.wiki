@@ -14,3 +14,8 @@ It is also possible to define a variable and not assign a value to it, but when 
     let int x;
 
 In this case it will be initialized to the default value or constructed if it happens to be of a **struct** type. These types will be discussed in a later section.
+
+You can also declare sized or unsized array variables in the same fashion. More details about arrays can be found [here](a).
+
+    let int[500] y;
+    let int[] z;
