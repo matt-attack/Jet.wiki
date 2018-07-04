@@ -16,7 +16,7 @@ To run the included tests:
 
     jet runtests
 
-Available command line options:
+## Available command line options:
 
  -o 0/1/2/3: specifies compiler optimization level
 
@@ -34,7 +34,7 @@ Available command line options:
 
  --debug 0/1/2: specifies amount of debug information to output, 0 is none, 1 is line information, 2 is everything
 
-List of supported verbs:
+## List of supported verbs:
 
  build (project_name) (configuration_name) (command line options...)
     * builds the specified project
