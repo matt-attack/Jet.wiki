@@ -26,6 +26,8 @@ Available command line options:
 
  -r: runs the created executable after compiling the program
 
+ -ir: outputs output.ir with LLVM IR source in your build directory when building
+
  --target target_name: sets the compilation target as a triplet such as 'i686-pc-linux-gnu'
 
  --linker linker_command: sets the command for the linker you want to uses, defaults to gnu ld style usage for any custom linker
