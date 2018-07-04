@@ -1,7 +1,7 @@
 [[Home|Home]]   
 [[Command Line|Command Line]]    
 [[Project Files|Project Files]]
-#[[Syntax|Syntax]]
+## [[Syntax|Syntax]]
 * [[Variables|Variables]]
 * [[Functions|Functions]]
 * [[Structs|Structs]]
