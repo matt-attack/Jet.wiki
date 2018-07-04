@@ -8,3 +8,4 @@
 * [[Generators|Generators]]
 * [[Extension Methods|Extension Methods]]
 * [[Arrays|Arrays]]
+* [[Templates|Templates]]
