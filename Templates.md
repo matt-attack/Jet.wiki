@@ -12,3 +12,8 @@ You declare a struct or function template as follows:
     {
       return arg;
     }
+
+To instantiate a template struct just add < followed by your type name and > after it as shown below:
+
+    let MyStruct<int> v;
+    v.val = 5;
