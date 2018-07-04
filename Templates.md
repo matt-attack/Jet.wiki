@@ -17,3 +17,8 @@ To instantiate a template struct just add < followed by your type name and > aft
 
     let MyStruct<int> v;
     v.val = 5;
+
+Template argument inference is supported so you do not always have to specify a type when calling a templated function:
+
+   let int i = 5;
+   let int r = DoThing(i);
