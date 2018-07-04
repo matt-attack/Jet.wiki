@@ -2,13 +2,13 @@ Jet supports a limited form of Templates that is more similar to generics. Unlik
 
 You declare a struct or function template as follows:
   
-  // Any is the trait name, T is the template variable name
-  struct MyStruct<Any T>
-  {
-    T val;
-  }
+    // Any is the trait name, T is the template variable name
+    struct MyStruct<Any T>
+    {
+      T val;
+    }
 
-  fun T DoThing<Any T>(T arg)
-  {
-    return arg;
-  }
+    fun T DoThing<Any T>(T arg)
+    {
+      return arg;
+    }
