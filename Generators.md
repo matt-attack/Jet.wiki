@@ -1,4 +1,3 @@
-#Generators
 Generators are functions that effectively pause and return a value whenever a yield statement is hit. They are defined just like functions, but use the *generator* keyword instead of *fun*.
 
     generator int generator_func(int max)
