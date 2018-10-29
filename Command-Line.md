@@ -1,10 +1,10 @@
 To build a project one can simply run 'jet build' followed by the name of the project like so:
 
-    jet build project_name
+    jet build <project_name>
 
 To specify the build configuration you want to use specify it after the project name as so:
 
-    jet build project_name configuration_name
+    jet build <project_name> <configuration_name>
 
 If no build configuration is specified it defaults to the first one in the project file
 
@@ -36,13 +36,13 @@ To run the included tests:
 
 ## List of supported verbs:
 
- build (project_name) (configuration_name) (command line options...)
+ build <project_name> [configuration_name] [command line options...]
     * builds the specified project
 
  runtests
     * builds and runs included tests
 
- new (project_name)
+ new <project_name>
     * creates a new project called project_name in your current directory
 
  projects
