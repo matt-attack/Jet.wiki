@@ -11,7 +11,8 @@ You can then clone Jet and build it in a similar fashion.
 ```
 git clone https://github.com/matt-attack/Jet.git
 cd Jet
-cmake . --build```
+cmake . --build
+```
 
 
 
