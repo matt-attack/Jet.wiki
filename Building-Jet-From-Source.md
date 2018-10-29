@@ -1,6 +1,6 @@
-In order to build the Jet compiler from source you will first need to download LLVM 6.0.
+In order to build the Jet compiler from source you will first need to download LLVM 6.0 from [http://releases.llvm.org/6.0.1/llvm-6.0.1.src.tar.xz](http://releases.llvm.org/6.0.1/llvm-6.0.1.src.tar.xz).
 
-`wget [http://releases.llvm.org/6.0.1/llvm-6.0.1.src.tar.xz](http://releases.llvm.org/6.0.1/llvm-6.0.1.src.tar.xz)`
+`wget http://releases.llvm.org/6.0.1/llvm-6.0.1.src.tar.xz`
 
 Extract it somewhere and cd into the directory then run:
 
