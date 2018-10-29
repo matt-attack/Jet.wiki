@@ -4,14 +4,14 @@ In order to build the Jet compiler from source you will first need to download L
 
 Extract it somewhere and cd into the directory then run:
 
-`cmake . --build`
+`cmake --build .`
 
 You can then clone Jet and build it in a similar fashion.
 
 ```
 git clone https://github.com/matt-attack/Jet.git
 cd Jet
-cmake . --build
+cmake --build .
 ```
 
 
