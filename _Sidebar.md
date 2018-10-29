@@ -1,4 +1,5 @@
-[[Home|Home]]   
+[[Home|Home]]  
+[[Building From Source|Building Jet From Source]]  
 [[Command Line|Command Line]]    
 [[Project Files|Project Files]]
 ## [[Syntax|Syntax]]
