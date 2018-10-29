@@ -14,6 +14,8 @@ cd Jet
 cmake --build .
 ```
 
+If it has trouble finding LLVM (as is usual on windows) you may have to change the HINT path on line 7 of the CMakeLists.txt where it tries to find_package LLVM to the actual path to your LLVM folder.
+
 
 
 
